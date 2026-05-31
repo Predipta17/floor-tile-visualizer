@@ -1,3 +1,4 @@
+
 # 🏠 AI Floor Tile Visualizer
 
 An end-to-end, AI-powered desktop web application that lets users upload a room photo and any tile/marble texture to see a photorealistic preview of their new floor in seconds. It uses state-of-the-art semantic segmentation, perspective-aware computer vision texture mapping, and physics-inspired image blending.
